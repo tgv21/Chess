@@ -8,7 +8,7 @@ Jeu d'échecs à deux joueurs en **Python**, avec une interface graphique réali
 
 ## Contexte
 
-Ce projet a été réalisé dans le cadre d'un cours de programmation. La consigne : **concevoir un jeu en n'utilisant que les bases de la programmation orientée objet** vues en cours, c'est-à-dire des classes, des attributs et des méthodes. L'**héritage** et le **polymorphisme** n'avaient pas encore été abordés : c'est pourquoi les pièces sont toutes représentées par une seule classe, et non par une classe par type de pièce.
+Ce projet a été réalisé dans le cadre d'un cours de programmation en terminal. La consigne : **concevoir un jeu en n'utilisant que les bases de la programmation orientée objet** vues en cours, c'est-à-dire des classes, des attributs et des méthodes. L'**héritage** et le **polymorphisme** n'avaient pas encore été abordés : c'est pourquoi les pièces sont toutes représentées par une seule classe, et non par une classe par type de pièce.
 
 ## Fonctionnalités
 
